@@ -1,5 +1,11 @@
 # Murder of Crows
 
+## ⚡ One-line install
+
+```sh
+git clone https://github.com/RobbieUK1/omarchy-murder-of-crows.git && bash omarchy-murder-of-crows/install.sh
+```
+
 A true-black OLED Omarchy theme with pure `#000000` interface backgrounds, ash text, and cool pewter accents. Eleven original crow wallpapers pair atmospheric wildlife photography with mist, weathered stone, and quiet landscapes.
 
 ![Solitude](backgrounds/01-solitude.png)
